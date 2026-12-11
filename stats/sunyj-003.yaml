@@ -1,5 +1,5 @@
 username: sunyj-003
-updatedAt: 2026-12-11T06:27:16.314Z
+updatedAt: 2026-12-11T06:46:00.447Z
 skills:
   database-migrations:
     count: 11
@@ -76,8 +76,11 @@ skills:
   to-questionnaire:
     count: 3
     lastUsed: 2026-12-07T09:03:31.428Z
+  handoff:
+    count: 1
+    lastUsed: 2026-12-11T06:27:26.759Z
 interventions:
-  sessions: 308
+  sessions: 309
   interrupt: 74
   toolReject: 55
   correction: 15
@@ -432,7 +435,7 @@ daily:
     priceVersion: litellm-2026-10-31-b264711
 attended:
   interventions:
-    sessions: 306
+    sessions: 307
     interrupt: 74
     toolReject: 55
     correction: 15
